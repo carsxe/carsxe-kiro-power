@@ -35,6 +35,14 @@ The first CarsXE tool call opens a CarsXE sign-in page in your browser (OAuth). 
 - Docs: https://docs.carsxe.com
 - MCP server source: https://github.com/carsxe/carsxe-mcp-server
 
+## Privacy
+
+CarsXE's privacy policy, including how the hosted MCP server and API handle tool requests: https://carsxe.com/privacy-policy
+
+## Support
+
+Questions or problems: info@carsxe.com, or open an issue at https://github.com/carsxe/carsxe-kiro-power/issues. You can also reach the team at https://carsxe.com/contact.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
