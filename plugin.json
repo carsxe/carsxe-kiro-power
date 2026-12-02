@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "carsxe",
+  "version": "1.0.0",
+  "description": "Vehicle data from CarsXE: decode VINs and license plates, check recalls, estimate market value, and pull vehicle history, images, and OBD code explanations.",
+  "author": {
+    "name": "CarsXE",
+    "url": "https://api.carsxe.com"
+  },
+  "keywords": ["vin", "vin decoder", "vehicle", "car", "recall", "license plate", "market value", "vehicle history", "obd", "carsxe"],
+  "homepage": "https://api.carsxe.com",
+  "repository": "https://github.com/carsxe/carsxe-kiro-power",
+  "license": "MIT"
+}
